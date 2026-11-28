@@ -68,9 +68,8 @@ background: url({{asset('./img/main/inner-bg.png')}});
                     Szombathelyen
                 </li>
                 <li class="list-disc ml-3">
-                    7 új hulladékgyűjtő udvar Bükön, Körmenden, Őriszentpéteren,
-                    Rábahídvégen, Répcelakon, Szentgotthárdon, Szombathelyen,
-                    valamint Kőszegen, a meglévő hulladékudvar fejlesztése
+                    7 új hulladékgyűjtő udvar Bükön, Körmenden, Pankaszon,
+                    Rábahídvégen, Répcelakon, Szentgotthárdon, Szombathelyen.
                 </li>
                 <li class="list-disc ml-3">80 db új hulladékgyűjtő sziget</li>
                 <li class="list-disc ml-3">150 db új üveggyűjtő-pont</li>
