@@ -258,7 +258,7 @@
                 <p class="text-gray-500 text-lg text-center">
                     <span id="currentYear"></span> &copy; Copyright Készítette:
                     <span class="text-emerald-400">
-                        <a href="https://webbees.hu" target="__blank" class="hover:text-emerald-300">webbees</a>
+                        <a href="https://zsoltberta.hu" target="__blank" class="hover:text-emerald-300">Berta Zsolt e.v.</a>
                     </span>
                 </p>
                 </div>
